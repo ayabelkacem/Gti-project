@@ -1,0 +1,45 @@
+# Aider AI coding tool
+.aider*
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+manager_passwords.json
+
+# Local HR source data and generated outputs
+/*.csv
+/*.xlsx
+/*.json
+/*.png
+uploads/
+**/uploads/
+
+# Python virtual environments
+.venv/
+.venv-1/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
